@@ -1,0 +1,128 @@
+.shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 520px);
+  align-items: stretch;
+  gap: 24px;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(59,130,246,0.22) 0%, transparent 32%),
+    radial-gradient(circle at 84% 2%, rgba(168,85,247,0.18) 0%, transparent 26%),
+    linear-gradient(180deg, #091120 0%, #07111f 100%);
+}
+
+.hero {
+  padding: 40px;
+  border-radius: 28px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(59,130,246,0.28) 0%, transparent 28%),
+    radial-gradient(circle at 80% 10%, rgba(236,72,153,0.18) 0%, transparent 22%),
+    linear-gradient(180deg, rgba(9,17,32,0.96) 0%, rgba(7,17,31,0.96) 100%);
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.42);
+  position: relative;
+  overflow: hidden;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #67e8f9;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.title {
+  margin: 18px 0 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.03;
+  letter-spacing: -0.06em;
+}
+
+.description {
+  max-width: 680px;
+  color: #94a3b8;
+  line-height: 1.75;
+  margin-top: 16px;
+}
+
+.monitorPanel {
+  position: absolute;
+  left: 40px;
+  right: 40px;
+  bottom: 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+.miniPanel {
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(10,22,40,0.76);
+}
+
+.panelTitle {
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+.stat {
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(255,255,255,0.04);
+}
+
+.statLabel {
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.formWrap {
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 980px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .monitorPanel {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    margin-top: 32px;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .shell {
+    padding: 16px;
+  }
+
+  .hero {
+    padding: 26px;
+    border-radius: 22px;
+  }
+}
